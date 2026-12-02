@@ -13,14 +13,14 @@ This sample demonstrates how to localize and globalize the Syncfusion Blazor Dat
 
 ## Prerequisites
 
-* Visual Studio 2022 or Visual Studio Code
+* .NET SDK 10.0 and Visual Studio 2026 or Visual Studio Code
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
-2. Open the solution located within the repository using Visual Studio 2022.
+2. Open the solution located within the repository using Visual Studio 2026.
 3. Restore all NuGet packages required by the project.
 4. Build the application to verify that dependencies and localization resources are configured correctly.
 5. Run the project.
@@ -39,7 +39,8 @@ dotnet run
 
 ## Project Structure
 
-- `BlazorApp1/wwwroot/` — stores static resources used by the application, including localization and globalization assets.
+- `BlazorApp1/Resources/` — German (`de`) Syncfusion localization resources.
+- `BlazorApp1/wwwroot/` — static assets.
 - `BlazorApp1/Pages/` — contains the Razor page that renders the Syncfusion Blazor DataGrid. 
 
 ## Support and Feedback
