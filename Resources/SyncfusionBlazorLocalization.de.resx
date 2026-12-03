@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Grid_EmptyRecord" xml:space="preserve"><value>Keine Datensätze zum Anzeigen</value></data>
+  <data name="Grid_True" xml:space="preserve"><value>wahr</value></data>
+  <data name="Grid_False" xml:space="preserve"><value>falsch</value></data>
+  <data name="Grid_InvalidFilterMessage" xml:space="preserve"><value>Ungültige Filterdaten</value></data>
+  <data name="Grid_GroupDropArea" xml:space="preserve"><value>Ziehen Sie eine Spaltenüberschrift hierher, um die Spalte zu gruppieren</value></data>
+  <data name="Grid_UnGroup" xml:space="preserve"><value>Klicken Sie hier, um die Gruppierung aufzuheben</value></data>
+  <data name="Grid_GroupDisable" xml:space="preserve"><value>Die Gruppierung ist für diese Spalte deaktiviert</value></data>
+  <data name="Grid_FilterbarTitle" xml:space="preserve"><value>"s Filterbalkenzelle</value></data>
+  <data name="Grid_EmptyDataSourceError" xml:space="preserve"><value>DataSource darf beim ersten Laden nicht leer sein, da Spalten aus dataSource in AutoGenerate Column Grid generiert werden</value></data>
+  <data name="Grid_Add" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Grid_Edit" xml:space="preserve"><value>Bearbeiten</value></data>
+  <data name="Grid_Cancel" xml:space="preserve"><value>Stornieren</value></data>
+  <data name="Grid_Update" xml:space="preserve"><value>Aktualisieren</value></data>
+  <data name="Grid_Delete" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Grid_Print" xml:space="preserve"><value>Drucken</value></data>
+  <data name="Grid_Pdfexport" xml:space="preserve"><value>PDF-Export</value></data>
+  <data name="Grid_Excelexport" xml:space="preserve"><value>Excel-Export</value></data>
+  <data name="Grid_Wordexport" xml:space="preserve"><value>Word-Export</value></data>
+  <data name="Grid_Csvexport" xml:space="preserve"><value>CSV-Export</value></data>
+  <data name="Grid_Search" xml:space="preserve"><value>Suche</value></data>
+  <data name="Grid_Columnchooser" xml:space="preserve"><value>Säulen</value></data>
+  <data name="Grid_Save" xml:space="preserve"><value>sparen</value></data>
+  <data name="Grid_Item" xml:space="preserve"><value>Artikel</value></data>
+  <data name="Grid_Items" xml:space="preserve"><value>Artikel</value></data>
+  <data name="Grid_EditOperationAlert" xml:space="preserve"><value>Keine Datensätze zum Bearbeiten ausgewählt</value></data>
+  <data name="Grid_DeleteOperationAlert" xml:space="preserve"><value>Keine Datensätze zum Löschen ausgewählt</value></data>
+  <data name="Grid_SaveButton" xml:space="preserve"><value>sparen</value></data>
+  <data name="Grid_OKButton" xml:space="preserve"><value>OK</value></data>
+  <data name="Grid_CancelButton" xml:space="preserve"><value>Stornieren</value></data>
+  <data name="Grid_EditFormTitle" xml:space="preserve"><value>Details von</value></data>
+  <data name="Grid_AddFormTitle" xml:space="preserve"><value>Neuen Datensatz hinzufügen</value></data>
+  <data name="Grid_BatchSaveConfirm" xml:space="preserve"><value>Möchten Sie die Änderungen wirklich speichern?</value></data>
+  <data name="Grid_BatchSaveLostChanges" xml:space="preserve"><value>Nicht gespeicherte Änderungen gehen verloren. Sind Sie sicher, dass Sie fortfahren möchten?</value></data>
+  <data name="Grid_ConfirmDelete" xml:space="preserve"><value>Möchten Sie den Datensatz wirklich löschen?</value></data>
+  <data name="Grid_CancelEdit" xml:space="preserve"><value>Möchten Sie die Änderungen wirklich abbrechen?</value></data>
+  <data name="Grid_ChooseColumns" xml:space="preserve"><value>Spalte auswählen</value></data>
+  <data name="Grid_SearchColumns" xml:space="preserve"><value>Spalten durchsuchen</value></data>
+  <data name="Grid_Matchs" xml:space="preserve"><value>Keine Treffer gefunden</value></data>
+  <data name="Grid_FilterButton" xml:space="preserve"><value>Filter</value></data>
+  <data name="Grid_ClearButton" xml:space="preserve"><value>klar</value></data>
+  <data name="Grid_StartsWith" xml:space="preserve"><value>Beginnt mit</value></data>
+  <data name="Grid_EndsWith" xml:space="preserve"><value>Endet mit</value></data>
+  <data name="Grid_Contains" xml:space="preserve"><value>Enthält</value></data>
+  <data name="Grid_Equal" xml:space="preserve"><value>Gleich</value></data>
+  <data name="Grid_NotEqual" xml:space="preserve"><value>Nicht gleich</value></data>
+  <data name="Grid_LessThan" xml:space="preserve"><value>Weniger als</value></data>
+  <data name="Grid_LessThanOrEqual" xml:space="preserve"><value>Weniger als oder gleich</value></data>
+  <data name="Grid_GreaterThan" xml:space="preserve"><value>Größer als</value></data>
+  <data name="Grid_GreaterThanOrEqual" xml:space="preserve"><value>Größer als oder gleich</value></data>
+  <data name="Grid_ChooseDate" xml:space="preserve"><value>Wählen Sie ein Datum</value></data>
+  <data name="Grid_EnterValue" xml:space="preserve"><value>Geben Sie den Wert ein</value></data>
+  <data name="Grid_Copy" xml:space="preserve"><value>Kopieren</value></data>
+  <data name="Grid_Group" xml:space="preserve"><value>Nach dieser Spalte gruppieren</value></data>
+  <data name="Grid_autoFitAll" xml:space="preserve"><value>Automatisch alle Spalten anpassen</value></data>
+  <data name="Grid_autoFit" xml:space="preserve"><value>Diese Spalte automatisch anpassen</value></data>
+  <data name="Grid_Export" xml:space="preserve"><value>Export</value></data>
+  <data name="Grid_FirstPage" xml:space="preserve"><value>Erste Seite</value></data>
+  <data name="Grid_LastPage" xml:space="preserve"><value>Letzte Seite</value></data>
+  <data name="Grid_PreviousPage" xml:space="preserve"><value>Vorherige Seite</value></data>
+  <data name="Grid_NextPage" xml:space="preserve"><value>Nächste Seite</value></data>
+  <data name="Grid_SortAscending" xml:space="preserve"><value>Aufsteigend sortieren</value></data>
+  <data name="Grid_SortDescending" xml:space="preserve"><value>Absteigend sortieren</value></data>
+  <data name="Grid_EditRecord" xml:space="preserve"><value>Datensatz bearbeiten</value></data>
+  <data name="Grid_DeleteRecord" xml:space="preserve"><value>Aufzeichnung löschen</value></data>
+  <data name="Grid_FilterMenu" xml:space="preserve"><value>Filter</value></data>
+  <data name="Grid_SelectAll" xml:space="preserve"><value>Wählen Sie Alle</value></data>
+  <data name="Grid_Blanks" xml:space="preserve"><value>Leerzeichen</value></data>
+  <data name="Grid_FilterTrue" xml:space="preserve"><value>Wahr</value></data>
+  <data name="Grid_FilterFalse" xml:space="preserve"><value>Falsch</value></data>
+  <data name="Grid_NoResult" xml:space="preserve"><value>Keine Treffer gefunden</value></data>
+  <data name="Grid_ClearFilter" xml:space="preserve"><value>Filter löschen</value></data>
+  <data name="Grid_NumberFilter" xml:space="preserve"><value>Anzahl Filter</value></data>
+  <data name="Grid_TextFilter" xml:space="preserve"><value>Textfilter</value></data>
+  <data name="Grid_DateFilter" xml:space="preserve"><value>Datumsfilter</value></data>
+  <data name="Grid_DateTimeFilter" xml:space="preserve"><value>DateTime-Filter</value></data>
+  <data name="Grid_MatchCase" xml:space="preserve"><value>Match-Fall</value></data>
+  <data name="Grid_Between" xml:space="preserve"><value>Zwischen</value></data>
+  <data name="Grid_CustomFilter" xml:space="preserve"><value>Benutzerdefinierte Filter</value></data>
+  <data name="Grid_CustomFilterPlaceHolder" xml:space="preserve"><value>Geben Sie den Wert ein</value></data>
+  <data name="Grid_CustomFilterDatePlaceHolder" xml:space="preserve"><value>Wählen Sie ein Datum</value></data>
+  <data name="Grid_AND" xml:space="preserve"><value>UND</value></data>
+  <data name="Grid_OR" xml:space="preserve"><value>ODER</value></data>
+  <data name="Grid_ShowRowsWhere" xml:space="preserve"><value>Zeilen anzeigen, in denen:</value></data>
+</root>

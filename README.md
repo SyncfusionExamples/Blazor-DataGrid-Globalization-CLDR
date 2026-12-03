@@ -1,53 +1,61 @@
-# Blazor DataGrid - Globalization with CLDR Files
+# Blazor DataGrid Globalization in Blazor WebAssembly App
+
+A sample Blazor WebAssembly application demonstrating how to localize and globalize the [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) component using `de-DE` culture and German localization resources.
 
 ## Overview
 
-This sample demonstrates how to localize and globalize the Syncfusion Blazor DataGrid by loading culture-specific CLDR resources in a Blazor client application. The implementation focuses on configuring the Grid to display localized text and culture-aware formatting based on the selected or configured culture. Using CLDR data ensures that dates, numbers, currencies, and other culture-dependent values are rendered consistently according to regional standards.
+This repository demonstrates best practices for configuring globalization and localization for the Syncfusion Blazor DataGrid in a Blazor WebAssembly application. The sample includes various configurations and features such as:
 
-## Key Features
+- **German (`de-DE`) culture configuration** (Dates, numbers, and EUR currency formatting)
+- **Custom Syncfusion localization** (`ISyncfusionStringLocalizer` backed by `.resx` resource files)
+- **Interactive DataGrid features** (Sorting, grouping, and paging enabled)
+- **Fluent 2 theme** (Styled with `Syncfusion.Blazor.Themes` Fluent 2 stylesheet)
 
-- Demonstrates globalization support for the Syncfusion Blazor DataGrid.
-- Uses CLDR (Common Locale Data Repository) resources to provide culture-specific formatting information.
-- Shows how localized Grid text and culture-aware formatting can be applied within a Blazor client application.
-- Includes culture configuration required for localized DataGrid rendering.
+The application is built on .NET 10 with Blazor WebAssembly and demonstrates localized DataGrid rendering.
+
+## Features
+
+- **Culture-Aware Formatting** - Displays `OrderDate` in `yMd` format and `Freight` in `C2` currency format for `de-DE`
+- **Localized Grid UI Text** - Translates DataGrid UI strings using `SyncfusionBlazorLocalization.de.resx`
+- **Sorting** - Interactive column sorting across order records
+- **Grouping** - Drag-and-drop column grouping with localized group drop area text
+- **Paging** - Built-in pagination for order data
+- **Fluent 2 Theme** - Modern UI styled with Syncfusion Fluent 2 theme
 
 ## Prerequisites
 
-* Visual Studio 2022 or Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## Run with Visual Studio
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the solution located within the repository using Visual Studio 2022.
-3. Restore all NuGet packages required by the project.
-4. Build the application to verify that dependencies and localization resources are configured correctly.
-5. Run the project.
-6. Open the page hosting the Syncfusion Blazor DataGrid and observe the localized UI text and culture-aware formatting applied through the CLDR resources.
+* Checkout this project to a location in your disk.
+* Open the project (`BlazorApp1.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorApp1.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-## Project Structure
+## References
 
-- `BlazorApp1/wwwroot/` — stores static resources used by the application, including localization and globalization assets.
-- `BlazorApp1/Pages/` — contains the Razor page that renders the Syncfusion Blazor DataGrid. 
+**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/data-grid/global-local
 
-## Support and Feedback
-
-- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
-- To report an issue specific to this sample, open a GitHub issue in this repository.
-- Refer to the Syncfusion Blazor DataGrid globalization documentation: https://blazor.syncfusion.com/documentation/datagrid/global-local
-
-## License
-
-This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
+**Online examples**: https://blazor.syncfusion.com/demos/datagrid/default-functionalities?theme=fluent2
