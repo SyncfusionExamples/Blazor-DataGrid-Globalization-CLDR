@@ -56,6 +56,6 @@ dotnet run
 
 ## References
 
-**Documentation**: https://blazor.syncfusion.com/documentation/datagrid/global-local
+**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/data-grid/global-local
 
 **Online examples**: https://blazor.syncfusion.com/demos/datagrid/default-functionalities?theme=fluent2
